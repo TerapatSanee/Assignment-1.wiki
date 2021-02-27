@@ -1,1 +1,1 @@
-Welcome to the Assignment-1 wiki!
+วิธีการติดตั้ง Jenkins และการตั้งค่า (Configuration) ทั้งหมด (Step-by-step)
