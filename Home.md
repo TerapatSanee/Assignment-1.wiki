@@ -92,7 +92,7 @@
 
 ![](https://github.com/TerapatSanee/Assignment-1/blob/main/robotframework/Result1.png)
 
-![](https://github.com/TerapatSanee/Assignment-1/blob/main/robotframework/%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%20Project%20testRobot.png)
+![](https://github.com/TerapatSanee/Assignment-1/blob/main/robotframework/Result2.png)
 
 ## การติดตั้งและตั้งต่า Robot framework plugin ให้สามารถดูผลลัพธ์การทดสอบของ Robot framework ได้
 
