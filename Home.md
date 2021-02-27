@@ -62,12 +62,11 @@
 สร้าง Project ชื่อ TestPullGithub
 ![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/42.png)
 
+![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/43.png)
+
 ![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/28.png)
 
-![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/42.png)
-
-
-![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/43.png)
+![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/44.png)
 
 ## การตั้งค่า (Configuration) ในการที่จะทำให้ Jenkins สามารถ Compile code ที่เขียนด้วยภาษาต่างๆ เช่น ภาษา Python ได้โดยอัตโนมัติ
 
