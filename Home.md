@@ -61,7 +61,7 @@
 
 ![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/54.png)
 
-![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/50.png)
+![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/51.png)
 
 ![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/53.png)
 
@@ -69,9 +69,7 @@
 
 ![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/52.png)
 
-![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/51.png)
-
-![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/49.png)
+![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/50.png)
 
 ## การตั้งค่า (Configuration) ในการที่จะทำให้ Jenkins สามารถทำงานร่วมกับ Robotframework เพื่อทำการทดสอบระดับ UAT บน Web application ได้
 
