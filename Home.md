@@ -86,19 +86,13 @@
 
 ![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/46.png)
 
-
 ![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/47.png)
-
-
-![](https://github.com/TerapatSanee/Assignment-1/blob/main/robotframework/Result1.png)
-
-![](https://github.com/TerapatSanee/Assignment-1/blob/main/robotframework/Result2.png)
-
-![](https://github.com/TerapatSanee/Assignment-1/blob/main/robotframework/%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%20Project%20testRobot.png)
-
 
 ![](https://github.com/TerapatSanee/Assignment-1/blob/main/robotframework/%E0%B9%83%E0%B8%AA%E0%B9%88%20path%20%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%20Robot%20%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%20Run%20%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87%20Run%20%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C.png)
 
+![](https://github.com/TerapatSanee/Assignment-1/blob/main/robotframework/Result1.png)
+
+![](https://github.com/TerapatSanee/Assignment-1/blob/main/robotframework/%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%20Project%20testRobot.png)
 
 ## การติดตั้งและตั้งต่า Robot framework plugin ให้สามารถดูผลลัพธ์การทดสอบของ Robot framework ได้
 
