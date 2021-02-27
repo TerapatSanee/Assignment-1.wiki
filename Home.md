@@ -109,6 +109,7 @@ Result Robotframework
 
 ## การติดตั้งและตั้งต่า Robot framework plugin ให้สามารถดูผลลัพธ์การทดสอบของ Robot framework ได้
 
+เข้าไปที่ Manage Jenkins ---> Manager Plugin ---> available และ search Robotframework และกด Install พร้อม Restart
 ![](https://github.com/TerapatSanee/Assignment-1/blob/main/robotframework/%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%20Robot%20framework%20plugin.png)
 
 
