@@ -3,7 +3,7 @@
 กดปุ่ม Download
 ![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/1.png)
 
-
+เลือก Os Windows
 ![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/2.png)
 
 
