@@ -7,9 +7,11 @@
 ![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/2.png)
 
 กด Next
+
 ![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/3.png)
 
 กด Next สามารถเปลี่ยนที่บันทึกได้ 
+
 ![](https://github.com/TerapatSanee/Assignment-1/blob/main/image_jenkins/4.png)
 
 เลือกด้านบน แล้วกด Next
